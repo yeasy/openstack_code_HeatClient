@@ -1,10 +1,10 @@
 OpenStack HeatClient 源码分析
 ============
-[HeatClient](http://docs.openstack.org/developer/python-heatclient) 是 OpenStack Heat 引擎的客户端实现，包括一个客户端 heat 命令，和一套 Python 的 API（实现了 heatclient 模块）。
+[HeatClient](https://docs.openstack.org/python-heatclient/latest/) 是 OpenStack Heat 引擎的客户端实现，包括一个客户端 heat 命令，和一套 Python 的 API（实现了 heatclient 模块）。
 
-本书将剖析 HeatClient 的代码。
+这份笔记写于 2014 年。下方的 0.2 是笔记修订号，原文未注明对应的上游提交。
 
-最新版本在线阅读：[GitBook](https://www.gitbook.io/book/yeasy/openstack_code_HeatClient)。
+从[章节目录](SUMMARY.md)进入，或先读[heat 命令如何调用 Python 客户端](heatclient/shellpy.md)。上游源码见 [python-heatclient](https://opendev.org/openstack/python-heatclient)。
 
 本书源码在 Github 上维护，欢迎参与： [https://github.com/yeasy/openstack_code_HeatClient](https://github.com/yeasy/openstack_code_HeatClient)。
 
